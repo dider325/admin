@@ -7,8 +7,8 @@
   var envUrl = window.ENV_SUPABASE_URL;
   var envKey = window.ENV_SUPABASE_ANON_KEY;
 
-  var hardcodedUrl = "https://your-supabase-project.supabase.co";
-  var hardcodedKey = "YOUR_SUPABASE_ANON_KEY";
+  var hardcodedUrl = "https://klmdvqwsvtllomvwahdx.supabase.co";
+  var hardcodedKey = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImtsbWR2cXdzdnRsbG9tdndhaGR4Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODUzNDgzNDEsImV4cCI6MjEwMDkyNDM0MX0.VdxmDGZdvR7vBNZQguLzkbXkIlCgT9YxaU9-iIcvJQ8";
 
   var url = (envUrl && envUrl.trim() !== "") ? envUrl.trim() : hardcodedUrl;
   var key = (envKey && envKey.trim() !== "") ? envKey.trim() : hardcodedKey;
