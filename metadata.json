@@ -1,0 +1,8 @@
+{
+  "name": "FAÉ Haus Studio",
+  "description": "FAÉ Haus Studio designs residential and commercial interiors crafted with intention — luxury, minimal, and timeless spaces.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
